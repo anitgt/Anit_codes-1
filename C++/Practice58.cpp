@@ -276,6 +276,20 @@ void printPattern20(int n) {
         cout << endl;
     }
 }
+
+void printPattern21(int n) {
+    for(int i = 0; i < n; i++) {
+        for(int j=0; j<n;j++) {
+            if(i==0 || i== n-1 || j==0 || j== n-1) {
+                cout << "*";
+            } else {
+                cout << " ";
+            }
+        }
+        cout << endl;
+    }
+}
+
 int main() {
     int t;
     cout << "Enter test case no: ";
@@ -284,6 +298,6 @@ int main() {
     int n;
     cout << "Enter a input number for pattern: ";
     cin >> n;
-    printPattern20(n);
+    printPattern21(n);
     }
 }
