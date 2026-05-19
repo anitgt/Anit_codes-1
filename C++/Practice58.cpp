@@ -290,6 +290,19 @@ void printPattern21(int n) {
     }
 }
 
+void printPattern22(int n) {
+    for(int i=0; i <2*n-1; i++) {
+        for(int j=0; j<2*n-1; j++) {
+            int top = i;
+            int left = j;
+            int right = (2*n-1) -j;
+            int down = (2*n -2) -i;
+            cout << (n- min(min(top,down), min(left,right)));
+        }
+        cout << endl;
+    }
+}
+
 int main() {
     int t;
     cout << "Enter test case no: ";
@@ -298,6 +311,6 @@ int main() {
     int n;
     cout << "Enter a input number for pattern: ";
     cin >> n;
-    printPattern21(n);
+    printPattern22(n);
     }
 }
