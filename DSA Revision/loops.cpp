@@ -124,6 +124,17 @@ void pattern10(int n) {
     }
 }
 
+void pattern11(int n) {
+    int counter = 1;
+    for(int i=1; i<=n;i++) {
+        for(int j=1; j<=i; j++) {
+            cout << counter << " ";
+            counter++; 
+        }
+        cout << endl;
+        }
+    }
+
 int main() {
     int t;
     cout << "Enter Test cases: ";
@@ -131,7 +142,7 @@ int main() {
     for(int i=0; i<t; i++) {
         int n;
     cin >> n;
-    pattern10(n);
+    pattern11(n);
     };
 
     return 0;
