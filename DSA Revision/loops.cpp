@@ -37,8 +37,24 @@ void pattern4(int n) {
 }
 void pattern5(int n) {
     for(int i=0; i <=n; i++) {
-        for(int j=n; j>=i; j--) {
+        for(int j=0; j<= n-i+1; j++) {
             cout << "*" << " ";
+        }
+        cout << endl;
+    }
+}
+
+void pattern6(int n) {
+    for(int i=0; i<n; i++) {
+        for(int j=0; j< n-i+1;j++) {
+            cout << " ";
+        }
+        for(int k=0; k<2*i+1;k++) {
+            cout << "*";
+        }
+        
+        for(int j=0; j< n-i+1;j++) {
+            cout << " ";
         }
         cout << endl;
     }
@@ -51,7 +67,7 @@ int main() {
     for(int i=0; i<t; i++) {
         int n;
     cin >> n;
-    pattern5(n);
+    pattern6(n);
     };
 
     return 0;
