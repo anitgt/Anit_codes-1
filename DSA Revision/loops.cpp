@@ -78,6 +78,7 @@ void pattern7(int n) {
     }
 }
 
+
 int main() {
     int t;
     cout << "Enter Test cases: ";
@@ -85,6 +86,7 @@ int main() {
     for(int i=0; i<t; i++) {
         int n;
     cin >> n;
+    pattern6(n);
     pattern7(n);
     };
 
