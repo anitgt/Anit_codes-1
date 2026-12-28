@@ -229,6 +229,31 @@ void pattern17(int n) {
         cout << endl;
     }
 }
+
+void pattern18(int n) {
+    int space = 2*n-2;
+    for(int i=1; i<=2*n-1; i++) {
+        int stars = i;
+        if(i>n) stars = 2*n-i;
+        //star
+        for(int j=1; j<= stars; j++) {
+            cout << "*";
+        }
+
+        //space
+        for(int j=1; j<= space; j++) {
+            cout << " ";
+        }
+
+        //star
+        for(int j=1; j<= stars; j++) {
+            cout << "*";
+        }
+        cout << endl;
+        if(i<n) space-=2;
+        else space+=2;
+    }
+}
 int main() {
     int t;
     cout << "Enter Test cases: ";
@@ -236,7 +261,7 @@ int main() {
     for(int i=0; i<t; i++) {
         int n;
     cin >> n;
-    pattern17(n);
+    pattern18(n);
     };
 
     return 0;
