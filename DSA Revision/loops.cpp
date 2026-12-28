@@ -145,6 +145,15 @@ void pattern12(int n) {
     }
 }
 
+void pattern13(int n) {
+    for(int i=0; i<n; i++) {
+        for(char ch = 'A'; ch<= 'A' + (n- i -1); ch++) {
+            cout << ch << " ";
+        }
+        cout << endl;
+    }
+}
+
 int main() {
     int t;
     cout << "Enter Test cases: ";
@@ -152,7 +161,7 @@ int main() {
     for(int i=0; i<t; i++) {
         int n;
     cin >> n;
-    pattern12(n);
+    pattern13(n);
     };
 
     return 0;
